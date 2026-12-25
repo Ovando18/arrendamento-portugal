@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Segredos e configuração local
+.streamlit/secrets.toml
+.env
+
+# Temporários, editores e SO
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+
+# Exportações do utilizador
+arrendaradar_*.csv
+arrendaradar_*.xlsx
